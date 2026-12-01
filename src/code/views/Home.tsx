@@ -33,7 +33,7 @@ export const Home: React.FC = () => {
 				</li>
 				<li>
 					<Trans i18nKey="home.interests.maths">
-						Category theory, logic, type theory, formalisation of mathematics, (linear) algebra
+						Category theory, logic, type theory, formalisation of mathematics, (universal) algebra
 					</Trans>
 				</li>
 			</ul>

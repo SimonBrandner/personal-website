@@ -106,5 +106,5 @@
 	"home.interests.foss": "FOSS software: Linux, NixOS, Sway, Neovim, Matrix, Element",
 	"home.interests.heading": "Interests",
 	"home.interests.langs": "Strongly typed and/or functional programming languages: Rust, Haskell, Agda, Rocq, Nix",
-	"home.interests.maths": "Category theory, logic, type theory, formalisation of mathematics, (linear) algebra"
+	"home.interests.maths": "Category theory, logic, type theory, formalisation of mathematics, (universal) algebra"
 }
