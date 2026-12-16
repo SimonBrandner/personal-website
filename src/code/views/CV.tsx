@@ -247,7 +247,7 @@ export const CV: React.FC = () => {
 					<CVPart
 						name={t("cv.bootcamp", "Summer Programming Boot Camp")}
 						from="2025"
-						to="2025"
+						to="2026"
 						link="https://cw.fel.cvut.cz/wiki/courses/pri-bootcamp/start"
 					>
 						<p>
